@@ -1,0 +1,1 @@
+{"version":2,"defects":{"Tests\\Unit\\FibonacciCalculatorServiceTest::test_uptrend_retracement_and_extension":7},"times":{"Tests\\Unit\\FibonacciCalculatorServiceTest::test_uptrend_retracement_and_extension":0.012,"Tests\\Unit\\PivotCalculatorServiceTest::test_it_calculates_classic_pivot_levels":0.001}}
